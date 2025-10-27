@@ -1,0 +1,131 @@
+/* General */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0a192f; /* Azul mar profundo */
+  color: #e6f1ff;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #112240;
+}
+
+.header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.header .buscador input {
+  padding: 5px;
+  border-radius: 4px;
+  border: none;
+}
+
+.header .buscador button {
+  padding: 5px 10px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  background-color: #0f1c3c;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.navbar ul li a {
+  color: #e6f1ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar ul li a:hover {
+  color: #64ffda;
+}
+
+/* Productos */
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.producto {
+  background-color: #112240;
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+.producto img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+}
+
+/* Botones */
+button {
+  background-color: #64ffda;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #7f5af0;
+  color: white;
+}
+
+/* Carrito */
+.carrito-lista {
+  padding: 20px;
+  background-color: #112240;
+  border-radius: 8px;
+  margin: 20px;
+}
+
+.carrito-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.carrito-item img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+/* Contador carrito */
+.contador {
+  background-color: #64ffda;
+  color: #0a192f;
+  padding: 2px 6px;
+  border-radius: 50%;
+  margin-left: 5px;
+  font-weight: bold;
+}
